@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class UsernameDisplay {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter username: ");
+        String username = sc.nextLine();
+
+        int charsToShow = 4;
+        String result;
+
+        if (username.length() >= charsToShow) {
+            result = username.substring(0, charsToShow);
+        } else {
+            result = username;
+        }
+
+        System.out.println("Displayed username: " + result);
+
+        sc.close();
+    }
+}
